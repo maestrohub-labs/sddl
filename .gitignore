@@ -1,0 +1,15 @@
+# Binaries / coverage
+*.exe
+*.test
+*.out
+coverage.txt
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Go fuzz cache (regenerated; cache only — DO NOT ignore testdata/fuzz/corpus/* if you add committed seeds later)
+.cache/

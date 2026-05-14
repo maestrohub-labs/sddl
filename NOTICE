@@ -1,0 +1,12 @@
+maestrohub-labs/sddl
+Copyright 2026 maestrohub-labs
+
+This product includes software developed at maestrohub-labs.
+
+This package is a clean-room implementation of the Windows SDDL /
+SECURITY_DESCRIPTOR binary wire format, written from the publicly published
+Microsoft Open Specifications document [MS-DTYP]: Windows Data Types
+(https://learn.microsoft.com/openspecs/windows_protocols/ms-dtyp/).
+
+No copyrighted source code from any third-party SDDL/SECURITY_DESCRIPTOR
+library was consulted or used during the writing of this package.
